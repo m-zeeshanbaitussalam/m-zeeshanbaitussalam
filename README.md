@@ -29,11 +29,12 @@ I enjoy building complex systems **from first principles**: from custom 2-layer 
 | **[AeroRF-Swarm 3D Hologram](https://m-zeeshanbaitussalam.github.io/AeroRF-Swarm/demo_hologram.html)** | Three.js · Python · ROS 2 | SAR drone swarm multistatic Wi-Fi CSI / mmWave 3D localization viewer |
 | **[CNC Costing Calculator](https://m-zeeshanbaitussalam.github.io/CNC-Costing-Calculator/)** | Embedded WASM · HTML | Offline single-file CNC machining & tool-wear estimator (files stay local) |
 | **[Electroplating Studio](https://m-zeeshanbaitussalam.github.io/electroplating/)** | Three.js · MQTT · Web Serial | In-browser 3D STL true surface-area calculator & ESP32 hardware controller |
+| **[DK-Circuit-V2-Pro Interactive Guide](https://m-zeeshanbaitussalam.github.io/DK-Circuit-V2-Pro/)** | Proteus · Gerbers · PID | 2-layer robotics PCB build guide, wiring & QTR-8A PID setup |
 | **[Wind-Sphere VAWT 3D](https://m-zeeshanbaitussalam.github.io/Wind-Sphere-VAWT-3D/)** | Three.js · WebGL | Parametric 6-blade spherical vertical-axis wind turbine explorer |
 
 ---
 
-### Open-Source GitHub Portfolio (22 Live Repositories · MIT · CI Verified)
+### Open-Source GitHub Portfolio (25 Live Repositories · MIT · CI Verified)
 
 #### Robotics, Drones, Firmware & Embedded Systems
 | Repository | Stack | What It Solves |
@@ -43,12 +44,14 @@ I enjoy building complex systems **from first principles**: from custom 2-layer 
 | **[ESP32-DualLink-RC-TX](https://github.com/m-zeeshanbaitussalam/ESP32-DualLink-RC-TX)** | ESP32-S3 · nRF24 · LoRa | SPI-guarded dual-link RC drone transmitter (`2.4 GHz` + `433 MHz` failover) with SH1106 OLED HUD |
 | **[Assistive-Morse-Glove-ESP32](https://github.com/m-zeeshanbaitussalam/Assistive-Morse-Glove-ESP32)** | ESP32-S3 · BLE · MPU6050 | Assistive tactile Morse glove: BLE UART haptics, 5 flex sensors & DFPlayer speech (full A–Z) |
 | **[RPi-IMU-DoorMonitor](https://github.com/m-zeeshanbaitussalam/RPi-IMU-DoorMonitor)** | Raspberry Pi · Python · I2C | Self-healing MPU6050 door/chiller monitor with gravity auto-orientation & `systemd` recovery |
+| **[DK-Circuit-V2-Pro](https://github.com/m-zeeshanbaitussalam/DK-Circuit-V2-Pro)** | Proteus · Gerbers · Arduino | Custom 2-layer robotics PCB, 10-file Gerber pack, QTR-8A PID & [live guide](https://m-zeeshanbaitussalam.github.io/DK-Circuit-V2-Pro/) |
 | **[Mini-CNC-FluidNC-Config](https://github.com/m-zeeshanbaitussalam/Mini-CNC-FluidNC-Config)** | FluidNC · ESP32-S3 · YAML | Verified 3-axis Cartesian CNC RMT config, homing, hard limits, SD SPI & touch probe pinout |
 
 #### Manufacturing Web Apps, CAD-as-Code & Hardware Enclosures
 | Repository | Stack | What It Solves |
 |---|---|---|
 | **[CNC-Costing-Calculator](https://github.com/m-zeeshanbaitussalam/CNC-Costing-Calculator)** | WASM · JS · G-Code | Zero-server browser CNC machining & tool-wear job costing engine ([live](https://m-zeeshanbaitussalam.github.io/CNC-Costing-Calculator/)) |
+| **[CNC-Quote-Engine](https://github.com/m-zeeshanbaitussalam/CNC-Quote-Engine)** | FastAPI · Docker · G-Code | CAD feature recognition, DFM checks, Fanuc/Mach3 cycle-time simulator & DXF/F3D fixtures |
 | **[electroplating](https://github.com/m-zeeshanbaitussalam/electroplating)** | Three.js · Web Serial · MQTT | 3D STL surface-area calculator + 4-mode ESP32 plating sequencer ([live](https://m-zeeshanbaitussalam.github.io/electroplating/)) |
 | **[Wind-Sphere-VAWT-3D](https://github.com/m-zeeshanbaitussalam/Wind-Sphere-VAWT-3D)** | Three.js · WebGL | Interactive parametric 6-blade spherical VAWT viewer ([live](https://m-zeeshanbaitussalam.github.io/Wind-Sphere-VAWT-3D/)) |
 | **[Parametric-CAD-Scripts](https://github.com/m-zeeshanbaitussalam/Parametric-CAD-Scripts)** | CadQuery · Fusion 360 · SCAD | Hex-groove enclosure lid, hinged keycase, sheet-metal leaf & XIAO ESP32-C3 cat-ear case |
@@ -62,6 +65,7 @@ I enjoy building complex systems **from first principles**: from custom 2-layer 
 #### AI, Computer Vision, Agents & Quantitative Research Tooling
 | Repository | Stack | What It Solves |
 |---|---|---|
+| **[FatehCast](https://github.com/m-zeeshanbaitussalam/FatehCast)** | Kotlin · Python · Node.js | Cross-platform LAN/tunnel screen & audio sharing suite, PWA client & Android companion app |
 | **[FaceSwap-Studio-Kit](https://github.com/m-zeeshanbaitussalam/FaceSwap-Studio-Kit)** | Python · Computer Vision | Blur/exposure/resolution scorer, `dHash` dedupe, GPU/VRAM advisor & CLI planner |
 | **[LiveKit-VoiceOps-Starter](https://github.com/m-zeeshanbaitussalam/LiveKit-VoiceOps-Starter)** | Python · WebRTC · Docker | Declarative voice-agent profiles, 4 presets, worker codegen & `p50`/`p95` SLA telemetry |
 | **[Agency-Agent-Manager](https://github.com/m-zeeshanbaitussalam/Agency-Agent-Manager)** | Python · CLI | Zero-dep search, frontmatter linter, skill-overlap detector & selective pack installer |

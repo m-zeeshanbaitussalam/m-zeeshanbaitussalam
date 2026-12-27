@@ -33,7 +33,7 @@ I enjoy building complex systems **from first principles**: from custom 2-layer 
 
 ---
 
-### Open-Source GitHub Portfolio (18 Live Repositories · MIT · CI Verified)
+### Open-Source GitHub Portfolio (22 Live Repositories · MIT · CI Verified)
 
 #### Robotics, Drones, Firmware & Embedded Systems
 | Repository | Stack | What It Solves |
@@ -45,7 +45,7 @@ I enjoy building complex systems **from first principles**: from custom 2-layer 
 | **[RPi-IMU-DoorMonitor](https://github.com/m-zeeshanbaitussalam/RPi-IMU-DoorMonitor)** | Raspberry Pi · Python · I2C | Self-healing MPU6050 door/chiller monitor with gravity auto-orientation & `systemd` recovery |
 | **[Mini-CNC-FluidNC-Config](https://github.com/m-zeeshanbaitussalam/Mini-CNC-FluidNC-Config)** | FluidNC · ESP32-S3 · YAML | Verified 3-axis Cartesian CNC RMT config, homing, hard limits, SD SPI & touch probe pinout |
 
-#### Manufacturing Web Apps & CAD-as-Code
+#### Manufacturing Web Apps, CAD-as-Code & Hardware Enclosures
 | Repository | Stack | What It Solves |
 |---|---|---|
 | **[CNC-Costing-Calculator](https://github.com/m-zeeshanbaitussalam/CNC-Costing-Calculator)** | WASM · JS · G-Code | Zero-server browser CNC machining & tool-wear job costing engine ([live](https://m-zeeshanbaitussalam.github.io/CNC-Costing-Calculator/)) |
@@ -54,6 +54,10 @@ I enjoy building complex systems **from first principles**: from custom 2-layer 
 | **[Parametric-CAD-Scripts](https://github.com/m-zeeshanbaitussalam/Parametric-CAD-Scripts)** | CadQuery · Fusion 360 · SCAD | Hex-groove enclosure lid, hinged keycase, sheet-metal leaf & XIAO ESP32-C3 cat-ear case |
 | **[Expandable-Shoe-CAD](https://github.com/m-zeeshanbaitussalam/Expandable-Shoe-CAD)** | CadQuery · Python · STEP | Growing kids' shoe (`150 → 158.5 → 167 mm`) with rail lock, accordion sole & bellows upper |
 | **[SilentDome-v4-CAD](https://github.com/m-zeeshanbaitussalam/SilentDome-v4-CAD)** | Python · Blender · DXF | 12-camera + PTZ Ø1300 mm rooftop dome CAD pipeline, stability/FOV checks & flange DXFs |
+| **[QALAM-P7-A02-CAD](https://github.com/m-zeeshanbaitussalam/QALAM-P7-A02-CAD)** | Python · C++ · STEP | Compact 138.4 mm telescoping stand prototype: builder, verify suite, BOM & SHA-256 manifest |
+| **[DigiBoy-Pocket-CAD](https://github.com/m-zeeshanbaitussalam/DigiBoy-Pocket-CAD)** | Python · STEP · STL | Retro handheld camera enclosure (`ESP32-S3 + OV5640 + 2×18650`) |
+| **[Vbot-v3-Hardware](https://github.com/m-zeeshanbaitussalam/Vbot-v3-Hardware)** | STEP · OBJ · STL · DFM | Smart voice-AI assistant enclosure (Rev 3.1, calipered INMP441 mic pocket & SOS retainer) |
+| **[ESP-Truck-Dash-Enclosure](https://github.com/m-zeeshanbaitussalam/ESP-Truck-Dash-Enclosure)** | STEP · CAD | Two-piece automotive ESP dashboard enclosure (`15 mm` & `20 mm` top-lid variants) |
 
 #### AI, Computer Vision, Agents & Quantitative Research Tooling
 | Repository | Stack | What It Solves |

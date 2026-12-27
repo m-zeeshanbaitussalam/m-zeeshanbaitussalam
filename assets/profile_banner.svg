@@ -1,0 +1,48 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="55%" stop-color="#08142a"/>
+      <stop offset="100%" stop-color="#0d1e3a"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="85%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="360" rx="16" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="16" fill="url(#gl)"/>
+  <g stroke="#38bdf8" stroke-opacity="0.11" stroke-width="1" fill="none">
+    <circle cx="1060" cy="180" r="150"/>
+    <circle cx="1060" cy="180" r="102"/>
+    <circle cx="1060" cy="180" r="54"/>
+    <line x1="910" y1="180" x2="1210" y2="180"/>
+    <line x1="1060" y1="30" x2="1060" y2="330"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="968" cy="130" r="6"/><circle cx="1152" cy="130" r="6"/>
+    <circle cx="1152" cy="230" r="6"/><circle cx="968" cy="230" r="6"/>
+    <circle cx="1060" cy="180" r="9" fill="#38bdf8"/>
+  </g>
+  <g stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4,5">
+    <line x1="968" y1="130" x2="1060" y2="180"/>
+    <line x1="1152" y1="130" x2="1060" y2="180"/>
+    <line x1="1152" y1="230" x2="1060" y2="180"/>
+    <line x1="968" y1="230" x2="1060" y2="180"/>
+  </g>
+  <g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+    <rect x="64" y="54" width="276" height="30" rx="15" fill="#0f253c" stroke="#38bdf8" stroke-opacity="0.7"/>
+    <text x="82" y="74" fill="#7dd3fc" font-size="12" font-weight="700" letter-spacing="1.2">ROBOTICS · RF SENSING · AI SYSTEMS</text>
+    <text x="64" y="150" fill="#f8fafc" font-size="60" font-weight="800" letter-spacing="-1">Muhammad Zeeshan</text>
+    <text x="64" y="196" fill="#94a3b8" font-size="22">Building open-source robotics, drone swarms, voice AI</text>
+    <text x="64" y="228" fill="#94a3b8" font-size="22">&amp; quantitative developer tools — grounded in real engineering.</text>
+    <g font-size="13" font-weight="700">
+      <rect x="64" y="266" width="150" height="36" rx="9" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.75"/>
+      <text x="139" y="289" text-anchor="middle" fill="#4ade80">7 Open-Source Repos</text>
+      <rect x="228" y="266" width="144" height="36" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.75"/>
+      <text x="300" y="289" text-anchor="middle" fill="#7dd3fc">14/14 Green CI</text>
+      <rect x="386" y="266" width="170" height="36" rx="9" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.75"/>
+      <text x="471" y="289" text-anchor="middle" fill="#ddd6fe">Zero-Bloat Python</text>
+    </g>
+  </g>
+</svg>

@@ -1,27 +1,38 @@
 <p align="center">
-  <img src="assets/profile_banner.png" alt="Muhammad Zeeshan — Robotics, RF Sensing & AI Systems" width="100%" />
+  <img src="assets/profile_banner.png" alt="Muhammad Zeeshan — R&D Specialist | Aerospace Robotics, Embedded Systems, AI & Full-Stack" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Robotics%20%7C%20RF%20%7C%20AI%20Agents%20%7C%20Quant-0ea5e9?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square" alt="MIT" />
-  <img src="https://img.shields.io/badge/CI-GitHub%20Actions-38bdf8?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
+  <a href="https://www.linkedin.com/in/muhammad-zeeshan007/"><img src="https://img.shields.io/badge/LinkedIn-muhammad--zeeshan007-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://project.pakspeaks.com"><img src="https://img.shields.io/badge/Live-AQSA%20LMS-0ea5e9?style=flat-square" alt="AQSA LMS" /></a>
+  <a href="https://stem.pakspeaks.com"><img src="https://img.shields.io/badge/Live-PSSK%20STEM-14b8a6?style=flat-square" alt="PSSK STEM" /></a>
+  <a href="https://m-zeeshanbaitussalam.github.io/AeroRF-Swarm/demo_hologram.html"><img src="https://img.shields.io/badge/Live%203D%20Demo-AeroRF--Swarm-22d3ee?style=flat-square" alt="AeroRF-Swarm Live Demo" /></a>
+  <img src="https://img.shields.io/badge/Location-Rawalpindi%2C%20Pakistan-334155?style=flat-square" alt="Rawalpindi, Pakistan" />
 </p>
 
 ---
 
-### Featured Flagship Project
+### About Me
 
-**[AeroRF-Swarm](https://github.com/m-zeeshanbaitussalam/AeroRF-Swarm)** — *Fly-and-Perch Search-and-Rescue Drone Swarm Digital Twin*
-- Multistatic Wi-Fi CSI / mmWave 3D localization (adaptive Huber-LM resisting NLOS multipath outliers)
-- GPS-denied UWB inter-drone anchor self-calibration (`11.07 cm` mean 3D anchor error in sim)
-- Goertzel breathing & heart-rate vital-sign DSP (`15.9 / 72.0 BPM` recovered)
-- ESP32-S3 CSI firmware v2, ROS 2 Jazzy bridge, PyTorch `CSIPoseNet` trainer & zero-CDN live SSE 3D hologram viewer
-- **Live 3D Interactive Demo:** [m-zeeshanbaitussalam.github.io/AeroRF-Swarm/demo_hologram.html](https://m-zeeshanbaitussalam.github.io/AeroRF-Swarm/demo_hologram.html)
+I'm **Muhammad Zeeshan** — a multidisciplinary **R&D Specialist, Aerospace Robotics Engineer, Cyber-Physical Systems Architect, and Full-Stack AI Engineer** with **3+ years of hands-on engineering execution** and **5+ years of STEM teaching leadership**.
+
+I enjoy building complex systems **from first principles**: from custom 2-layer robotics PCBs, STM32/ESP32-S3 firmware, and 6-DOF drone simulators to SPICE-grade circuit solvers, local-LLM desktop agents, and production Big Data platforms.
 
 ---
 
-### Open-Source Toolkits (MIT Licensed · CI Verified)
+### Selected Production & R&D Highlights
+
+- **[AQSA LMS](https://project.pakspeaks.com)** — Production EdTech platform featuring a custom zero-RAM Node.js ReadLine stream engine querying **1.9M+ K–12 records (1.06 GB) in `<60 ms`**.
+- **[PSSK STEM](https://stem.pakspeaks.com)** — Browser-based SPICE-grade **Modified Nodal Analysis (MNA)** virtual circuit laboratory (66 files, transient solver + custom C++11/Pratt parser concepts).
+- **[AeroRF-Swarm](https://github.com/m-zeeshanbaitussalam/AeroRF-Swarm)** — Fly-and-Perch SAR drone swarm digital twin combining multistatic Wi-Fi CSI / mmWave 3D localization (Huber-LM), UWB anchor self-calibration, Goertzel vital-sign DSP, ESP32-S3 firmware, ROS 2 bridge, and a live 3D hologram viewer ([live demo](https://m-zeeshanbaitussalam.github.io/AeroRF-Swarm/demo_hologram.html)).
+- **TelloSim Pro** — 6-DOF quaternion flight dynamics simulator with 3-tier Hardware-in-the-Loop (Android → ESP32-S3 → WebGL).
+- **DK Circuit V2 Pro & Industrial Fab** — Custom 2-layer robotics PCBs, 3-axis FluidNC CNC builds, Kira 4/5-axis CNC machining, carbon/glass fiber molding, and automated ESP32 electroplating rigs.
+- **FatehCast** — Google Play-ready signed screen/audio sharing app (`7.72 MB` `.AAB`).
+- **STEM Curriculum & Mentorship** — 5+ years teaching & curriculum architecture across **AoPS**, **AMC 8/10**, **IPhO Physics**, **Beast Academy**, **Singapore/Vedic Math**, **FreeRTOS**, **ROS 2**, and **CAIE O/IGCSE/A-Level**.
+
+---
+
+### Open-Source GitHub Repositories (MIT · CI Verified)
 
 | Repository | Domain | What It Solves |
 |---|---|---|
@@ -35,19 +46,24 @@
 
 ---
 
-### Core Stack
+### Core Technical Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+- **AI & Data:** PyTorch, OpenCV, ONNX Runtime, Local LLMs (Ollama / Qwen / Gemma / Llama), Agentic RAG, Multi-Agent Systems, DeepONets, U-Net / DeepLabv3+
+- **Aerospace, Robotics & Embedded:** ArduPilot / PX4, MAVLink, ROS / ROS 2, FreeRTOS, ESP32-S3, STM32 (F411/F407/H7), Arduino, Raspberry Pi 5, FPGA (Vivado / Verilog / SystemVerilog / VHDL), KiCad / Altium / EasyEDA / LTspice
+- **Full-Stack & Mobile:** React, Next.js 14, TypeScript, Node.js, Express, Python (FastAPI / Django), PHP / Laravel 10, Kotlin / Jetpack Compose, React Native, Flutter, PostgreSQL, MySQL, MongoDB, Redis, InfluxDB, Docker, GitHub Actions
+- **3D, Graphics & CAD:** Blender, Three.js WebGL, Godot, SolidWorks, Fusion 360, AutoCAD, FluidNC CNC, Remotion
+
+---
+
+### Education, Credentials & Languages
+
+- **A-Level (ICS — Computer Science, Physics, Mathematics)** — *Baitussalam Talagang* (Department Topper)
+- **Dars-e-Nizami (Islamic Studies & Classical Arabic)** — *In Progress* (Top 10 Overall Track)
+- **University of Cambridge Credentials** — *3D Modeling Applications* • *Robotic Process Automation (RPA)*
+- **Languages:** English (Professional) • Urdu (Native) • Arabic (Classical / Intermediate)
 
 ---
 
 <p align="center">
-  <sub>All open-source toolkits ship with automated unit tests, GitHub Actions CI, MIT licensing & transparent upstream attribution.</sub>
+  <sub>Open to research collaborations, robotics/embedded engineering, AI systems, and technical advisory · Connect on <a href="https://www.linkedin.com/in/muhammad-zeeshan007/">LinkedIn</a></sub>
 </p>

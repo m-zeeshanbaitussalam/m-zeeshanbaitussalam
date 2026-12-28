@@ -62,6 +62,26 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/m-zeeshanbaitussalam/AeroSim-UE5">
+        <img src="assets/showcase/aerosim_banner.png" alt="AeroSim-UE5 Hardened Robotics and Aerial RF Simulator" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/m-zeeshanbaitussalam/AeroSim-UE5">AeroSim-UE5 v4.1.0</a></strong> &nbsp;<code>UE 5.8</code> <code>C++20</code> <code>PX4 SITL</code><br />
+      <sub>Hardened fork of Cosys-AirSim: exact local-NED dipole magnetometer math, RAII physics lock, RHI readback guard, NumPy 2.x SDK, 0.03s colormap LUT &amp; <code>AeroRF</code> bridge.</sub><br />
+      <sub>→ <a href="https://github.com/m-zeeshanbaitussalam/AeroSim-UE5">Repository</a> · <a href="https://github.com/m-zeeshanbaitussalam/AeroSim-UE5/releases/tag/v4.1.0">Release v4.1.0</a> · <a href="https://github.com/m-zeeshanbaitussalam/AeroSim-UE5/actions">6/6 CI Green</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/m-zeeshanbaitussalam/StepForge-ROS2">
+        <img src="assets/showcase/stepforge_banner.png" alt="StepForge-ROS2 Deterministic STEP CAD to URDF Builder" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/m-zeeshanbaitussalam/StepForge-ROS2">StepForge-ROS2 v2.2.0</a></strong> &nbsp;<code>ROS 2</code> <code>OpenCASCADE</code> <code>Three.js</code><br />
+      <sub>Deterministic STEP-to-URDF pipeline for Humble/Jazzy with PCA-oriented cylinder collisions, bounded worker pool, TTL cleanup &amp; opt-in <code>ros2_control</code> export.</sub><br />
+      <sub>→ <a href="https://github.com/m-zeeshanbaitussalam/StepForge-ROS2">Repository</a> · <a href="https://github.com/m-zeeshanbaitussalam/StepForge-ROS2/releases/tag/v2.2.0">Release v2.2.0</a> · <a href="https://github.com/m-zeeshanbaitussalam/StepForge-ROS2/actions">6/6 CI Green</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://m-zeeshanbaitussalam.github.io/Robotics-AI-OSS-Radar/">
         <img src="assets/showcase/radar_dash.png" alt="Robotics and Edge-AI OSS Radar Daily Tracker" width="100%" />
       </a>
@@ -138,7 +158,7 @@
 </details>
 
 <details>
-<summary><strong>🗂️ Browse Full 32-Repository Open-Source Catalog (MIT · CI Verified)</strong></summary>
+<summary><strong>🗂️ Browse Full 34-Repository Open-Source Catalog (MIT · CI Verified)</strong></summary>
 
 <br />
 
@@ -151,6 +171,8 @@
 #### Robotics, Drones, PCBs, Firmware &amp; Embedded Systems
 | Repository | Stack | What It Solves |
 |---|---|---|
+| **[AeroSim-UE5](https://github.com/m-zeeshanbaitussalam/AeroSim-UE5)** | C++20 · UE 5.8 · Python | Hardened Cosys-AirSim fork: exact NED dipole math, RAII physics lock, RHI guard, NumPy 2.x SDK &amp; `AeroRF` bridge (`v4.1.0`) |
+| **[StepForge-ROS2](https://github.com/m-zeeshanbaitussalam/StepForge-ROS2)** | Python · OpenCASCADE · ROS 2 | Deterministic STEP-to-URDF builder with PCA cylinder collisions, bounded workers &amp; `ros2_control` export (`v2.2.0`) |
 | **[PROTEAN-8-Robotics](https://github.com/m-zeeshanbaitussalam/PROTEAN-8-Robotics)** | C++17 · STM32G4/H7 · Python | **Active R&amp;D (Rev B WIP):** 8-axis FOC + CAN arm firmware, physics sim, kinematics &amp; live 3D viewer |
 | **[AeroRF-Swarm](https://github.com/m-zeeshanbaitussalam/AeroRF-Swarm)** | Python · ESP32-S3 · ROS 2 | Fly-and-Perch SAR drone swarm 3D RF localization, UWB cal, Goertzel vital DSP &amp; hologram UI (`v0.3.0`) |
 | **[TelloSim-Pro](https://github.com/m-zeeshanbaitussalam/TelloSim-Pro)** | Python · Three.js · Kotlin | 6-DOF quaternion drone simulator with 3-tier HIL (Android → ESP32-S3 BLE → WebGL) |

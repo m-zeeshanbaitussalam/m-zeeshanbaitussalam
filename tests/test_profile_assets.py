@@ -36,7 +36,7 @@ class TestPortfolioTelemetry(unittest.TestCase):
         self.assertNotIn("<script", svg_text.lower())
         self.assertNotIn("@import", svg_text.lower())
         self.assertIn("Muhammad Zeeshan", svg_text)
-        self.assertIn("32 MIT REPOS", svg_text)
+        self.assertIn("35 MIT REPOS", svg_text)
         self.assertIn("12 LIVE APPS", svg_text)
         self.assertIn("<animateTransform", svg_text)
 
@@ -48,7 +48,7 @@ class TestPortfolioTelemetry(unittest.TestCase):
         self.assertTrue(root.tag.endswith("svg"))
         self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 215")
         self.assertNotIn("<script", svg_text.lower())
-        self.assertIn("32 MIT Repositories", svg_text)
+        self.assertIn("35 MIT Repositories", svg_text)
         self.assertIn("12 Live GitHub Pages", svg_text)
         self.assertIn("Python", svg_text)
         self.assertIn("C++", svg_text)

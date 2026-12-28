@@ -37,7 +37,7 @@ class TestPortfolioTelemetry(unittest.TestCase):
         self.assertNotIn("@import", svg_text.lower())
         self.assertIn("Muhammad Zeeshan", svg_text)
         self.assertIn("32 MIT REPOS", svg_text)
-        self.assertIn("11 LIVE APPS", svg_text)
+        self.assertIn("12 LIVE APPS", svg_text)
         self.assertIn("<animateTransform", svg_text)
 
     def test_telemetry_svg_is_valid_xml_and_escapes_entities(self):
@@ -49,7 +49,7 @@ class TestPortfolioTelemetry(unittest.TestCase):
         self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 215")
         self.assertNotIn("<script", svg_text.lower())
         self.assertIn("32 MIT Repositories", svg_text)
-        self.assertIn("11 Live GitHub Pages", svg_text)
+        self.assertIn("12 Live GitHub Pages", svg_text)
         self.assertIn("Python", svg_text)
         self.assertIn("C++", svg_text)
 

@@ -116,7 +116,7 @@
 ---
 
 <details>
-<summary><strong>🌐 Explore All 11 Live GitHub Pages Apps, Simulators &amp; Interactive Portals</strong></summary>
+<summary><strong>🌐 Explore All 12 Live GitHub Pages Apps, Simulators &amp; Interactive Portals</strong></summary>
 
 <br />
 
@@ -126,7 +126,8 @@
 | **[Hardware Knowledge Graph (MCP)](https://m-zeeshanbaitussalam.github.io/Hardware-Knowledge-Graph-MCP/)** | Python · Canvas · MCP | Live 267-node graph scanned across firmware GPIOs, FluidNC YAML, BOM CSV &amp; CAD params |
 | **[PROTEAN-8 3D Workcell Replay](https://m-zeeshanbaitussalam.github.io/PROTEAN-8-Robotics/)** · [Guide](https://m-zeeshanbaitussalam.github.io/PROTEAN-8-Robotics/guide.html) | Three.js · C++17 · STM32 | 8-axis industrial robotic arm simulator replay + interactive Rev B software guide |
 | **[AeroRF-Swarm 3D Hologram](https://m-zeeshanbaitussalam.github.io/AeroRF-Swarm/demo_hologram.html)** | Three.js · Python · ROS 2 | SAR drone swarm multistatic Wi-Fi CSI / mmWave 3D localization viewer |
-| **[CNC Costing Calculator](https://m-zeeshanbaitussalam.github.io/CNC-Costing-Calculator/)** | Embedded WASM · HTML | Offline single-file CNC machining &amp; tool-wear estimator (files stay local) |
+| **[CNC Costing Calculator](https://m-zeeshanbaitussalam.github.io/CNC-Costing-Calculator/)** | WASM (`.wasm.gz`) · HTML | Slim `151 KB` UI + `3.09 MB` gzipped OpenCASCADE WASM CNC costing engine (files stay local) |
+| **[Expandable-Shoe 3D Viewer](https://m-zeeshanbaitussalam.github.io/Expandable-Shoe-CAD/)** | Three.js · CadQuery · STEP | Interactive growing-shoe studio viewer (`150 → 158.5 → 167 mm` detent lock &amp; exploded view) |
 | **[Electroplating Studio](https://m-zeeshanbaitussalam.github.io/electroplating/)** | Three.js · MQTT · Web Serial | In-browser 3D STL true surface-area calculator &amp; ESP32 hardware controller |
 | **[DK-Circuit-V2-Pro Guide](https://m-zeeshanbaitussalam.github.io/DK-Circuit-V2-Pro/)** | Proteus · Gerbers · PID | Interactive 2-layer robotics PCB build &amp; QTR-8A PID wiring guide |
 | **[Wind-Sphere VAWT 3D](https://m-zeeshanbaitussalam.github.io/Wind-Sphere-VAWT-3D/)** | Three.js · WebGL | Parametric 6-blade spherical vertical-axis wind turbine explorer |
@@ -168,7 +169,7 @@
 | **[electroplating](https://github.com/m-zeeshanbaitussalam/electroplating)** | Three.js · Web Serial · MQTT | 3D STL surface-area calculator + 4-mode ESP32 plating sequencer ([live](https://m-zeeshanbaitussalam.github.io/electroplating/)) |
 | **[Wind-Sphere-VAWT-3D](https://github.com/m-zeeshanbaitussalam/Wind-Sphere-VAWT-3D)** | Three.js · WebGL | Interactive parametric 6-blade spherical VAWT viewer ([live](https://m-zeeshanbaitussalam.github.io/Wind-Sphere-VAWT-3D/)) |
 | **[Parametric-CAD-Scripts](https://github.com/m-zeeshanbaitussalam/Parametric-CAD-Scripts)** | CadQuery · Fusion 360 · SCAD | Hex-groove enclosure lid, hinged keycase, sheet-metal leaf &amp; XIAO ESP32-C3 cat-ear case |
-| **[Expandable-Shoe-CAD](https://github.com/m-zeeshanbaitussalam/Expandable-Shoe-CAD)** | CadQuery · Python · STEP | Growing kids' shoe (`150 → 158.5 → 167 mm`) with rail lock, accordion sole &amp; bellows upper |
+| **[Expandable-Shoe-CAD](https://github.com/m-zeeshanbaitussalam/Expandable-Shoe-CAD)** | CadQuery · Three.js · STEP | Growing kids' shoe (`150 → 158.5 → 167 mm`) with rail lock &amp; [live 3D viewer](https://m-zeeshanbaitussalam.github.io/Expandable-Shoe-CAD/) |
 | **[SilentDome-v4-CAD](https://github.com/m-zeeshanbaitussalam/SilentDome-v4-CAD)** | Python · Blender · DXF | 12-camera + PTZ Ø1300 mm rooftop dome CAD pipeline, stability/FOV checks &amp; flange DXFs |
 | **[QALAM-P7-A02-CAD](https://github.com/m-zeeshanbaitussalam/QALAM-P7-A02-CAD)** | Python · C++ · STEP | Compact 138.4 mm telescoping stand prototype: builder, verify suite, BOM &amp; SHA-256 manifest |
 | **[DigiBoy-Pocket-CAD](https://github.com/m-zeeshanbaitussalam/DigiBoy-Pocket-CAD)** | Python · STEP · STL | Retro handheld camera enclosure (`ESP32-S3 + OV5640 + 2×18650`) |

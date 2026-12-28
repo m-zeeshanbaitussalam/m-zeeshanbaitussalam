@@ -35,7 +35,7 @@ LANG_COLORS: dict[str, str] = {
 DEFAULT_SNAPSHOT: dict[str, Any] = {
     "owner": OWNER,
     "portfolio_repos": 32,
-    "live_pages_apps": 11,
+    "live_pages_apps": 12,
     "custom_pcbs": CUSTOM_PCB_DESIGNS,
     "total_stars": 1,
     "total_forks": 0,

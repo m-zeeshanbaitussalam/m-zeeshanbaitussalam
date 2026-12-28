@@ -143,7 +143,7 @@
 | Live Demo | Stack | Description |
 |---|---|---|
 | **[Robotics &amp; Edge-AI OSS Radar](https://m-zeeshanbaitussalam.github.io/Robotics-AI-OSS-Radar/)** | Python · GitHub Actions | Daily automated star-velocity rankings across Drones, ROS 2, FOC, KiCad, CAD-as-Code &amp; Edge-AI |
-| **[Hardware Knowledge Graph (MCP)](https://m-zeeshanbaitussalam.github.io/Hardware-Knowledge-Graph-MCP/)** | Python · Canvas · MCP | Live 267-node graph scanned across firmware GPIOs, FluidNC YAML, BOM CSV &amp; CAD params |
+| **[Hardware Knowledge Graph (MCP)](https://m-zeeshanbaitussalam.github.io/Hardware-Knowledge-Graph-MCP/)** | Python · Force Graph · MCP | Interactive 267-node force-directed graph across GPIOs, FluidNC YAML, BOM CSV &amp; CAD params |
 | **[PROTEAN-8 3D Workcell Replay](https://m-zeeshanbaitussalam.github.io/PROTEAN-8-Robotics/)** · [Guide](https://m-zeeshanbaitussalam.github.io/PROTEAN-8-Robotics/guide.html) | Three.js · C++17 · STM32 | 8-axis industrial robotic arm simulator replay + interactive Rev B software guide |
 | **[AeroRF-Swarm 3D Hologram](https://m-zeeshanbaitussalam.github.io/AeroRF-Swarm/demo_hologram.html)** | Three.js · Python · ROS 2 | SAR drone swarm multistatic Wi-Fi CSI / mmWave 3D localization viewer |
 | **[CNC Costing Calculator](https://m-zeeshanbaitussalam.github.io/CNC-Costing-Calculator/)** | WASM (`.wasm.gz`) · HTML | Slim `151 KB` UI + `3.09 MB` gzipped OpenCASCADE WASM CNC costing engine (files stay local) |
@@ -158,7 +158,7 @@
 </details>
 
 <details>
-<summary><strong>🗂️ Browse Full 34-Repository Open-Source Catalog (MIT · CI Verified)</strong></summary>
+<summary><strong>🗂️ Browse Full 36-Repository Open-Source Catalog (MIT · CI Verified)</strong></summary>
 
 <br />
 
@@ -202,6 +202,7 @@
 | Repository | Stack | What It Solves |
 |---|---|---|
 | **[FatehCast](https://github.com/m-zeeshanbaitussalam/FatehCast)** | Kotlin · Python · Node.js | Cross-platform LAN/tunnel screen &amp; audio sharing suite, PWA client &amp; Android companion app |
+| **[MarkView-Pro](https://github.com/m-zeeshanbaitussalam/MarkView-Pro)** | Python · KaTeX · Mermaid | Offline Markdown reader/editor, terminal CLI, SSE hot-reload server &amp; standalone HTML exporter |
 | **[FreeRTOS-Mastery-Vault](https://github.com/m-zeeshanbaitussalam/FreeRTOS-Mastery-Vault)** | C · Arduino · HTML · Anki | Interactive RTOS study portal, drill app, flashcards, PDF workbooks &amp; 23 labs |
 | **[CV-ML-Mastery-Vault](https://github.com/m-zeeshanbaitussalam/CV-ML-Mastery-Vault)** | Python · HTML · Anki | Classical CV, CNNs, detection, ViTs &amp; MLOps portal, drill app, PDF workbooks &amp; 26 labs |
 | **[K12-STEM-Robotics-Curriculum](https://github.com/m-zeeshanbaitussalam/K12-STEM-Robotics-Curriculum)** | Markdown · HTML · PDF | 12 original K–12/AoPS/Olympiad/Robotics frameworks + live STEM Level 2 study guide |

@@ -34,20 +34,20 @@ LANG_COLORS: dict[str, str] = {
 
 DEFAULT_SNAPSHOT: dict[str, Any] = {
     "owner": OWNER,
-    "portfolio_repos": 35,
+    "portfolio_repos": 36,
     "live_pages_apps": 12,
     "custom_pcbs": CUSTOM_PCB_DESIGNS,
     "total_stars": 1,
     "total_forks": 0,
     "languages": {
-        "Python": 19,
+        "Python": 20,
         "C++": 7,
         "HTML": 4,
         "Other": 3,
         "JavaScript": 1,
         "YAML": 1,
     },
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-29",
 }
 
 FONT_SANS = "Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"

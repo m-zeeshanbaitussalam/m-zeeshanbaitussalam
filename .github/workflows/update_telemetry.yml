@@ -1,0 +1,35 @@
+name: Update Profile Telemetry
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh GitHub telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m unittest discover -s tests -v
+          python scripts/update_telemetry.py
+      - name: Commit updated SVG assets if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet assets/hero_banner.svg assets/portfolio_telemetry.svg assets/telemetry.json; then
+            git add assets/hero_banner.svg assets/portfolio_telemetry.svg assets/telemetry.json
+            git commit -m "chore(telemetry): update daily portfolio SVG metrics"
+            git push
+          else
+            echo "Telemetry unchanged."
+          fi

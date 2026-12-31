@@ -232,3 +232,23 @@
 <p align="center">
   <sub>Open to research collaborations, robotics/embedded engineering, AI systems, and technical advisory · Connect on <a href="https://www.linkedin.com/in/muhammad-zeeshan007/">LinkedIn</a></sub>
 </p>
+
+---
+
+## Featured Latest Releases
+
+| Project | Domain | Stack | Release |
+|---|---|---|---|
+| **[PulseForge](https://github.com/m-zeeshanbaitussalam/pulseforge)** | Pulse-level quantum control & GRAPE Web Studio | Python · NumPy | [v0.1.0](https://github.com/m-zeeshanbaitussalam/pulseforge/releases/tag/v0.1.0) |
+| **[PulseOTA](https://github.com/m-zeeshanbaitussalam/PulseOTA)** | Hardened ESP32 OTA updater (SHA-256 + ECDSA P-256) | C++ · Arduino · ESP32 | [v2.1.0](https://github.com/m-zeeshanbaitussalam/PulseOTA/releases/tag/v2.1.0) |
+| **[ArmPilot](https://github.com/m-zeeshanbaitussalam/ArmPilot)** | 6-DOF Arduino + PCA9685 robotic arm controller & firmware | Python · Arduino · C++ | [v2.0.0](https://github.com/m-zeeshanbaitussalam/ArmPilot/releases/tag/v2.0.0) |
+
+---
+
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m-zeeshanbaitussalam/m-zeeshanbaitussalam/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/m-zeeshanbaitussalam/m-zeeshanbaitussalam/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/m-zeeshanbaitussalam/m-zeeshanbaitussalam/output/github-contribution-grid-snake.svg" />
+</picture>
